@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Builder</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+        }
+        button {
+            padding: 10px;
+            width: 100%;
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Resume Builder</h1>
+<h3>Fill your details</h3>
+
+<form action="/generate" method="POST">
+
+    <label>Name:</label>
+    <input type="text" name="name" required>
+
+    <label>College:</label>
+    <input type="text" name="college" required>
+
+    <label>Year:</label>
+    <input type="text" name="year" required>
+
+    <label>Skills:</label>
+    <textarea name="skills" rows="2" required></textarea>
+
+    <button type="submit">Generate PDF</button>
+</form>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
