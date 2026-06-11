@@ -1,0 +1,13 @@
+left = 0; seen = set(); max_len = 0
+for right in range(len(s)):
+    while s[right] in seen:
+        seen.remove(s[left]); left += 1
+    seen.add(s[right])
+    max_len = max(max_len, right - left + 1)
+
+
+need = Counter(t); have = 0; formed = len(need)
+left = 0; min_window = ""
+counts = {}
+for right in range(len(s)):
+    # expand window logic here
